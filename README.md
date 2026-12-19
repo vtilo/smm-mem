@@ -5,9 +5,7 @@
 
 ## About
 
-SmmMem lets a regular usermode application talk to System Management Mode (SMM) through ACPI WMI without a custom kernel driver
-
-It supports physical and virtual reads and writes, VA to PA translation, process and module lookups, export resolution and memory dumps
+This project allows a regular usermode application talk to System Management Mode (SMM) through ACPI WMI without a custom kernel driver. It supports physical and virtual reads and writes, VA to PA translation, process and module lookups, export resolution and memory dumps
 
 https://github.com/user-attachments/assets/08513a12-0f89-47c3-982a-565fa84a9a5b
 
