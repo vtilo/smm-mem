@@ -1,6 +1,6 @@
 <p align="center">
     <h3 align="center">SmmMem</h3>
-    <p align="center"><i>Driverless Windows memory access through SMM with a user-mode API</i></p>
+    <p align="center"><i>Driverless Windows memory access through SMM with a usermode API</i></p>
 </p>
 
 ## About
